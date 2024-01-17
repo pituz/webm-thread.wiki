@@ -65,7 +65,7 @@ ffmpeg -i animu.mkv -ss 1:10 -t 40 -b:v 0 -crf 30 out.webm
 Минимальный пример:
 
 ```shell
-ffmpeg -i animu.mkv libsvtav1 -crf 30 -preset 6 out.webm`
+ffmpeg -i animu.mkv libsvtav1 -crf 38 -preset 6 out.webm`
 ```
 
 - `-crf` влияет на соотношение размер/качество — [есть смысл][av1-crf] использовать значения в диапазоне 38-50; чем **ниже** значение — тем **выше** качество результата и выше размер.
